@@ -1,4 +1,4 @@
 .env
 .streamlit/secrets.toml
-.devcontainer
-__pycache__
+.devcontainer/
+__pycache__/
