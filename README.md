@@ -1,6 +1,6 @@
 # AI PowerPoint Generator
 
-### From a topic to a structured PowerPoint presentation — without starting from scratch.
+### From a topic to a structured PowerPoint presentation - without starting from scratch.
 
 An AI-powered presentation generator that helps students transform ideas into structured, visually organized PowerPoint slides.
 
