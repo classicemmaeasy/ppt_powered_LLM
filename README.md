@@ -168,4 +168,3 @@ Focused on building practical AI-powered applications that automate repetitive t
 - User can enter their topics and specify the number of slides and it will generate a well structured content with an aesethetic design. 
 
 
-Link : https://pptapp.streamlit.app/
